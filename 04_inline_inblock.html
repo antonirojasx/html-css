@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bloque vs Linea</title>
+<style>
+    body {
+        font-family: sans-serif;
+        line-height: 1.6;
+        max-width: 800px;
+        margin: 20px auto;
+        color: #333;
+    }
+/*estilo para elementos de bloque*/
+    .ejemplo-block {
+        background-color: #ffe0e0; /*rojo claro*/
+        border: 2px solid #ff5f5f; /*rojo oscuro*/
+        margin: 10px 0;
+        padding: 10px;
+    }
+
+    7*estilo para elementos en linea*/
+    .ejemplo-inline {
+        background-color: #e0f7ff; /*azul claro*/
+        border: 2px solid #5fb25fff; /*azul oscuro*/
+        padding: 2px 5px;
+    }
+    hr {
+        border:0;
+        border-top: 1px solid #ccc;
+        margin: 40px 0;
+    }
+code {
+    background: #eee;
+    padding: 2px 4px;
+    border-radius: 4px;
+}
+
+
+</style>
+<body>
+    <h1>Guia de flujo HTML</h1>
+
+    <section>
+        <h2>Elementos de Bloque (<code>display: block</code>)</h2>
+        <p>Observa como estas cajas ocupan <strong>todo el ancho disponible</strong>y se apilan una sobre otra:</p>
+        <div class="ejemplo-block">soy un <code>&lt;div&gt;</code>(Block 1)</div>
+        <div class="ejemplo-block">soy un <code>&lt;div&gt;</code>(Block 2)</div>
+         <!-- los elementos de bloque siempre comienzan en una nueva línea y ocupan todo el ancho disponible, lo que hace que cada elemento de bloque se apile uno debajo del otro. En este ejemplo, cada <div> es un elemento de bloque, por lo que cada uno comienza en una nueva línea y ocupa todo el ancho disponible, creando un efecto de apilamiento. -->
+            <p><em>Conclusion:</em>Siempre empiezan en una nueva línea y ocupan todo el ancho disponible.</p>
+    
+        </section>
+
+    <hr>
+
+    <section>
+        <h2>2. Elementos en Línea (<code>display: inline</code>)</h2>
+        <p>Observa como estos elementos fluyen <strong>dentro del texto</strong> y solo ocupan el ancho de su contenido:</<p>
+        en este parrafo, tenemos un
+        <span class="ejemplo-inline"> span azul</span> seguido inmediatamente por otro
+        <span class="ejemplo-inline"> segundo span </span>
+
+        </p>
+        <p><em>Conclusion:</em>No rompen el flujo, se quedan al lado de sus vecinos</p>
+    </section>
+    <hr>
+
+    <section>
+     <h2>3. Comparacion Visual Final</h2>
+      
+     <div> class="ejemplo-block">
+        soy un bloque. S intentas poner un <span class="ejemplo-inline">span en línea</span> aqui, yo lo contengo pero no lo obligo a romper mi flujo. El bloque se mantiene como un bloque, y el span se mantiene como un span, cada uno con su propio comportamiento de flujo.
+     </div>
+     <p>
+        Texto nomral...
+        <span class="ejemplo-inline">soy inline</span>
+        <div class="ejemplo-bloque">¡Cuidado! soy un bloque apareciendo de la nada, He forzado un salto de linea</div>
+        ..... el texto continua aqui, pero el bloque anterior ha interrumpido el flujo normal del texto, creando una nueva linea para el bloque y luego continuando con el texto despues de el bloque. Esto demuestra claramente la diferencia entre los elementos de bloque, que rompen el flujo y ocupan toda la linea, y los elementos en linea, que fluyen dentro del texto sin romperlo.
+     </p>
+
+    </section>
+</body>
+</html>

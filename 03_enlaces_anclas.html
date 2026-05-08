@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enlaces y Anclas</title>
+</head>
+<body>
+    <!-- Enlaces: se utilizan para navegar entre paginas web, por ejemplo: cuando haces clic en un enlace, te lleva a otra pagina web o a otra seccion de la misma pagina web, a (anchor) significa ancla. Metafora: como en un barco te mantenien en una ubicacion especifica un ancla es justamente para que el usuario sepa donde buscar un recurso o hacia donde navegar en la pagina web -->
+     <!-- Los atributos son caracteristicas que se le asignan a los elementos HTML para modificar su comportamiento o apariencia, en este caso el atributo href vuelve funcional a la etiqueta <a> es por esta razon que se utiliza en el maquetado y no en el css dado que no es una caracteristica visual -->
+        <!-- href (hyper reference) es la referencia a un recurso, es decir, el destino del enlace -->
+    <!-- lo que esta dentro de la etiqueta <a> es el texto que se muestra al usuario, mientras que lo que esta dentro de href es la dirección a la que se dirige el enlace -->
+        <h2 title="Titulo de la pagina">enlaces o anclas</h2>
+    <!-- Por otra parte , el atributo title proporcina una descripcion del enlace que se muestra al usuario cuando pasa el mouse sobre él, las tecnologias de asistencia como lectores de pantalla utilizan este atributo para proporcionar informacion adicional al usuario, en el caso de personas invidentes estos les permite acceder -->
+    <a href="https://www.google.com">Ir a Google</a>
+    <br>
+    <a href="https://www.facebook.com">Ir a Facebook</a>
+    <br>
+    <a href="https://www.twitter.com">Ir a Twitter</a>
+    <!-- Anclas: se utilizan para navegar dentro de la misma pagina web, por ejemplo: cuando haces clic en un ancla, te lleva a otra seccion de la misma pagina web. -->
+    <a href="#seccion1">Ir a la Sección 1</a>
+    <br>
+    <a href="#seccion2">Ir a la Sección 2</a>
+    <br>
+    <a href="#seccion3">Ir a la Sección 3</a>
+
+    <!-- Para crear una ancla, se utiliza el atributo id en el elemento al que se quiere dirigir el enlace, por ejemplo: si quieres crear una ancla para la sección 1, se le asigna un id a esa sección, por ejemplo: id="seccion1" y luego se crea un enlace con el atributo href="#seccion1" para dirigir al usuario a esa sección. -->
+
+    <h2 id="seccion1">Sección 1</h2>
+    <p>Esta es la sección 1.</p>
+
+    <h2 id="seccion2">Sección 2</h2>
+    <p>Esta es la sección 2.</p>
+
+    <h2 id="seccion3">Sección 3</h2>
+    <p>Esta es la sección 3.</p>
+
+    <h2>enlaces con target a otra ventana</h2>
+    <a href="03-4_pagina_enlace4.html" target="_blank">Ir a enlace cuatro en nueva ventana</a>
+
+    <!-- el atributo target="_blank" hace que el enlace se abra en una nueva ventana o pestaña del navegador, por defecto siempre esta en self que significa la misma ventana -->
+</body>
+</html>
